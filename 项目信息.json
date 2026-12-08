@@ -61,5 +61,7 @@
     "mergeCommand": "git checkout dev && git remote add app https://gitee.com/ccunc-hdd/845a77.git && git fetch app && git read-tree --prefix=845a77/ -u app/master",
     "importCommand": "mysql -u root -p db_845a77 < 845a77/database/845a77.sql",
     "frontendCopy": "cp -r 845a77/frontend/modules/845a77 huidiandian-ui/public/modules/"
-  }
+  },
+  "license": "MIT",
+  "licenseFile": "LICENSE"
 }
