@@ -182,3 +182,63 @@ git commit -m "合并安全生产在线考试系统应用包"
 - 与开源平台 `ccunc-hdd/AIcode` 的协议相互独立：本项目只把自己的应用增量以 MIT 发布，合并后平台源码仍遵循其各自声明。
 
 Gitee 仓库根目录存在 `LICENSE` 后，仓库页会显示「MIT」许可证标识，不再提示「该仓库未声明开源许可证文件」。
+
+## 十四、重点页面截图
+
+> 每个子系统选 2 个功能较复杂、界面较完整的重点页面；点击子系统名可展开/收起（页签式，默认展开第一个，其余收起以减少页面高度）。
+
+**页签**：[01 安全知识题库](#shots-01) ｜ [02 试卷与组卷](#shots-02) ｜ [03 考试组织](#shots-03) ｜ [04 在线作答](#shots-04) ｜ [05 成绩与证书](#shots-05) ｜ [06 考试分析](#shots-06)
+
+<details id="shots-01" open>
+<summary><b>01 安全知识题库</b> · 题库工作台 / 试题维护操作台</summary>
+
+<img src="screenshots/01-tiku-gzt.jpg" alt="题库工作台" width="49%"> <img src="screenshots/01-shiti-caozuo-cz.jpg" alt="试题维护操作台" width="49%">
+
+<sub>左：题库工作台（tiku-gzt，按待审题量与知识点看板）｜右：试题维护操作台（shiti-caozuo-cz，批量改值、冲突提示与留痕）</sub>
+
+</details>
+
+<details id="shots-02">
+<summary><b>02 试卷与组卷</b> · 试卷编制页 / 试卷结构可视化编排台</summary>
+
+<img src="screenshots/02-shijuan-bianzhi.jpg" alt="试卷编制页" width="49%"> <img src="screenshots/02-shijuan-bianpai-cz.jpg" alt="试卷结构可视化编排台" width="49%">
+
+<sub>左：试卷编制页（shijuan-bianzhi，分步建卷、抽题与试组）｜右：试卷结构可视化编排台（shijuan-bianpai-cz，拖拽编排、规则校验）</sub>
+
+</details>
+
+<details id="shots-03">
+<summary><b>03 考试组织</b> · 场次编排操作台 / 报名报送</summary>
+
+<img src="screenshots/03-changci-bianpai-cz.jpg" alt="场次编排操作台" width="49%"> <img src="screenshots/03-baoming-baosong.jpg" alt="报名报送" width="49%">
+
+<sub>左：场次编排操作台（changci-bianpai-cz，容量校验与冲突定位）｜右：报名报送（baoming-baosong，班组定版与差异对照）</sub>
+
+</details>
+
+<details id="shots-04">
+<summary><b>04 在线作答</b> · 答卷答题 / 考试过程处置</summary>
+
+<img src="screenshots/04-dajuan-dati.jpg" alt="答卷答题" width="49%"> <img src="screenshots/04-guocheng-chuzhi.jpg" alt="考试过程处置" width="49%">
+
+<sub>左：答卷答题（dajuan-dati，倒计时、自动保存与交卷校验）｜右：考试过程处置（guocheng-chuzhi，切屏与异常处置留痕）</sub>
+
+</details>
+
+<details id="shots-05">
+<summary><b>05 成绩与证书</b> · 成绩复核处置台 / 证书签发</summary>
+
+<img src="screenshots/05-fuhe-chuzhi-cz.jpg" alt="成绩复核处置台" width="49%"> <img src="screenshots/05-zhengshu-qianfa.jpg" alt="证书签发" width="49%">
+
+<sub>左：成绩复核处置台（fuhe-chuzhi-cz，改判依据与确认人留痕）｜右：证书签发（zhengshu-qianfa，前置校验与批量发证）</sub>
+
+</details>
+
+<details id="shots-06">
+<summary><b>06 考试分析</b> · 班组缺考操作台 / 全公司考试分析看板</summary>
+
+<img src="screenshots/06-banzu-quekao-cz.jpg" alt="班组缺考操作台" width="49%"> <img src="screenshots/06-quangongsi-kb.jpg" alt="全公司考试分析看板" width="49%">
+
+<sub>左：班组缺考操作台（banzu-quekao-cz，缺考缺口与督办）｜右：全公司考试分析看板（quangongsi-kb，参考率与合格率分布）</sub>
+
+</details>
