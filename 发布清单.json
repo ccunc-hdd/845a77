@@ -26,11 +26,6 @@
   "generatedAt": "2026-12-08T01:57:51+0800",
   "files": [
     {
-      "path": "README.md",
-      "sizeBytes": 18539,
-      "sha256": "e932a26be91c36afcde059509f2cd5f9ec52ae9bd6f0a04adfe27f79ee595357"
-    },
-    {
       "path": "app_manifest.json",
       "sizeBytes": 184,
       "sha256": "4fe189242f57727c08d8ad888be628db018fe558e5afe7aa80c3202a00f14a3a"
@@ -4704,6 +4699,16 @@
       "path": "项目信息.json",
       "sizeBytes": 3274,
       "sha256": "7e2e0f38e9a419fea433767012402193910b2750f7fc1e92a6e3d5cf4fb7cf1d"
+    },
+    {
+      "path": "README.md",
+      "sizeBytes": 23231,
+      "sha256": "48503ceafa794be08a28f1c9a1b42d0024abf8c290a96a1c215e8b93df4bc783"
+    },
+    {
+      "path": "manual/安全生产在线考试系统使用手册.docx",
+      "sizeBytes": 22069548,
+      "sha256": "b2b61c8f66a3929d0ff0d93c3c9cdf78dab3952cb4ba104502313a528fbca4f7"
     }
   ]
 }
